@@ -1,0 +1,43 @@
+{
+    "notifications":  [
+
+                      ],
+    "reports":  [
+
+                ],
+    "items":  [
+
+              ],
+    "users":  [
+                  {
+                      "id":  "usr-admin-online",
+                      "createdAt":  "2026-11-29T00:00:00Z",
+                      "passwordHash":  "",
+                      "fullName":  "ReTrace Administrator",
+                      "officeLocation":  "CICS Office",
+                      "title":  "Administrator",
+                      "role":  "administrator",
+                      "isActive":  true,
+                      "department":  "CICS",
+                      "email":  "admin@retrace.example"
+                  }
+              ],
+    "recoveryRecords":  [
+
+                        ],
+    "claims":  [
+
+               ],
+    "nextRefSeq":  1,
+    "activityLogs":  [
+
+                     ],
+    "settings":  {
+                     "officeName":  "CICS Resource Recovery \u0026 Lost and Found Desk",
+                     "officeLocation":  "CICS Faculty \u0026 Student Services Office, 2nd Floor, BSU JPLPC-Malvar",
+                     "officeHours":  "Monday ??? Friday, 8:00 AM ??? 5:00 PM",
+                     "contactEmail":  "cics.retrace@g.batstate-u.edu.ph",
+                     "defaultTurnoverDesk":  "CICS Faculty \u0026 Dean Office (3rd Floor Desk)",
+                     "autoMatchEnabled":  true
+                 }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReTrace – BSU Malvar CICS Lost &amp; Found System</title>
+    <meta name="description" content="ReTrace: A Web-Based Resource Recovery and Asset Optimization System for Batangas State University – TNEU, JPLPC-Malvar Campus for CICS Department." />
+    <meta property="og:title" content="ReTrace – BSU Malvar CICS Lost &amp; Found System" />
+    <meta property="og:description" content="Report. Track. Recover. A centralized lost and found platform for the CICS community at Batangas State University – TNEU, JPLPC-Malvar Campus." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('retrace-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAFAFA] dark:bg-[#0E0D0E] text-[#231F20] dark:text-neutral-100 antialiased selection:bg-[#B91C23]/15 selection:text-[#69191C] dark:selection:bg-[#B91C23]/35 dark:selection:text-[#FFB347]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

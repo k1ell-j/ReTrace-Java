@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="retraceBg" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#231F20" />
+      <stop offset="30%" stop-color="#69191C" />
+      <stop offset="52%" stop-color="#B91C23" />
+      <stop offset="72%" stop-color="#ED1C24" />
+      <stop offset="90%" stop-color="#FF7028" />
+      <stop offset="100%" stop-color="#FFB347" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#retraceBg)" />
+  <!-- Geometric Angular Horse Head Silhouette -->
+  <path
+    d="M78 24L67 35L60 35L47 33L55 40L40 40L29 49L42 46L22 65L37 56L26 74L58 96L55 78C56 68 62 60 67 56L72 64L82 78L88 80L94 74L87 54L89 47L81 36L85 28L78 33L78 24Z"
+    fill="#141112"
+  />
+  <!-- Off-White Angular Line Cuts & Eye -->
+  <path d="M74 44L80 49L75 50L74 44Z" fill="#FAFAFA" />
+  <path d="M68 58L76 53L73 59L79 65" stroke="#FAFAFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M36 53L41 72L62 93" stroke="#FAFAFA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

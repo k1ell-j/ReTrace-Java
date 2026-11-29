@@ -1,0 +1,6 @@
+{
+  "name": "ReTrace – BSU Malvar CICS Lost & Found System",
+  "description": "ReTrace: A Web-Based Resource Recovery and Asset Optimization System for Batangas State University – TNEU, JPLPC-Malvar Campus for CICS Department.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
